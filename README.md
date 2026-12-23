@@ -1,16 +1,22 @@
-## Hi there 👋
+# Howdy, I'm CherylWatsonZZ34
 
-<!--
-**CherylWatsonZZ34/CherylWatsonZZ34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Indie hacker · Shipping small and often
 
-Here are some ideas to get you started:
+> Hi, I'm a network engineer. Speaks Spanish, Bulgarian & a bit of Latvian. Mostly TypeScript & Next.js. Loves robotics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** Kotlin, TypeScript & Node.js, Elixir, Go & Docker, C#, Julia
+
+### Curious about
+
+- testing
+- CLI design
+
+### Currently
+
+- 📚 Learning C# and Haskell
+- 📍 Around Curitiba
+
+### Away from the keyboard
+
+- Never far from running
+- Trying to keep the plants alive
